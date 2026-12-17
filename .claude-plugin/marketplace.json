@@ -1,0 +1,8 @@
+{
+  "name": "tax-atlas",
+  "description": "地域ごとの税と経費を出典つきで調べる Agent Skill",
+  "owner": {"name": "haranishi"},
+  "plugins": [
+    {"name": "tax-atlas", "source": "./", "description": "日本の市区町村ごとの税率・申告先・期限と、税額の概算、経費の整理"}
+  ]
+}

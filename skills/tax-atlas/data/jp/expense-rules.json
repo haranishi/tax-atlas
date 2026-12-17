@@ -1,0 +1,39 @@
+{
+  "schema": "tax-atlas/1",
+  "jurisdiction": "JP",
+  "applies": {"kind": "any"},
+  "sources": {
+    "kessan": {"url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0023005-091_01.pdf", "title": "国税庁 青色申告の手引き", "checked_at": "2026-12-16"},
+    "sme": {"url": "https://www.nta.go.jp/publication/pamph/hojin/kaisei_gaiyo2026/pdf/G.pdf", "title": "国税庁 令和8年度 法人税改正の概要（少額減価償却資産）", "checked_at": "2026-12-16"},
+    "sochiho": {"url": "https://laws.e-gov.go.jp/law/332AC0000000026", "title": "租税特別措置法（28条の2 個人・67条の5 法人）", "checked_at": "2026-12-16"}
+  },
+  "status": "confirmed",
+  "asset_thresholds": {"immediate_under": 100000, "pooled_under": 200000, "sme_special_under_before": 300000, "sme_special_under": 400000, "sme_special_from": "2026-04-01", "sme_special_annual": 3000000, "sme_special_requires": "青色申告の中小事業者", "sme_special_until": "2029-03-31", "source": "sochiho"},
+  "rules": [
+    {"keywords": ["所得税", "住民税", "市県民税", "市民税", "県民税", "国民健康保険", "国保税", "国民年金", "年金保険料", "介護保険料", "後期高齢者"], "category": "経費にならない（所得控除などで扱う）", "tax": "不課税", "ratio": 0, "note": "税金や社会保険料は経費ではない"},
+    {"keywords": ["生命保険", "医療保険", "がん保険"], "category": "経費にならない（生命保険料控除で扱う）", "tax": "非課税", "ratio": 0},
+    {"keywords": ["振込手数料", "決済手数料", "利用手数料", "stripe", "paypal", "square"], "category": "支払手数料", "tax": "10%", "ratio": 1},
+    {"keywords": ["収入印紙", "印紙代", "自動車税", "軽自動車税", "固定資産税", "事業税", "法務局", "登記"], "category": "租税公課", "tax": "不課税", "ratio": null, "note": "自宅や私用の車の分は事業の割合だけ"},
+    {"keywords": ["ヤマト運輸", "クロネコ", "佐川", "ゆうパック", "ゆうパケット", "クリックポスト"], "category": "荷造運賃", "tax": "10%", "ratio": 1},
+    {"keywords": ["切手", "レターパック", "郵便局", "日本郵便"], "category": "通信費", "tax": "10%", "ratio": 1},
+    {"keywords": ["ドコモ", "docomo", "kddi", "ソフトバンク", "softbank", "楽天モバイル", "ahamo", "povo", "linemo", "uqモバイル", "ワイモバイル", "iij", "mineo", "携帯", "フレッツ", "ntt東日本", "ntt西日本", "プロバイダ", "nuro", "jcom"], "category": "通信費", "tax": "10%", "ratio": null, "note": "私用と共用なら事業の割合で按分"},
+    {"keywords": ["電力", "電気料", "東北電力", "東京電力", "関西電力", "ガス料", "都市ガス", "プロパン", "水道料", "水道局"], "category": "水道光熱費", "tax": "10%", "ratio": null, "note": "自宅兼事務所なら按分"},
+    {"keywords": ["家賃", "賃料", "地代", "管理費", "月極"], "category": "地代家賃", "tax": "要確認", "ratio": null, "note": "住宅の家賃は非課税。自宅兼事務所は按分"},
+    {"keywords": ["eneos", "出光", "apollostation", "アポロステーション", "コスモ石油", "ガソリン", "軽油", "車検", "オートバックス", "イエローハット", "タイヤ"], "category": "車両費", "tax": "10%", "ratio": null, "note": "私用と共用なら按分。軽油引取税は不課税"},
+    {"keywords": ["駐車場", "パーキング", "タイムズ", "nexco", "etc利用", "高速道路"], "category": "旅費交通費", "tax": "10%", "ratio": 1},
+    {"keywords": ["新幹線", "jr", "鉄道", "電車", "バス", "タクシー", "ana", "jal", "航空", "ホテル", "宿泊", "suica", "pasmo", "icoca"], "category": "旅費交通費", "tax": "10%", "ratio": 1, "note": "私用の移動や旅行は除く"},
+    {"keywords": ["google広告", "google ads", "meta広告", "facebook広告", "instagram広告", "yahoo!広告", "x広告", "チラシ", "ラクスル", "名刺"], "category": "広告宣伝費", "tax": "要確認", "ratio": 1, "note": "国外の事業者の広告は消費税の扱いを確認"},
+    {"keywords": ["adobe", "google workspace", "microsoft", "aws", "amazon web services", "github", "openai", "anthropic", "figma", "notion", "zoom", "slack", "cloudflare", "vercel", "dropbox"], "category": "通信費", "tax": "要確認", "ratio": 1, "note": "国外の事業者は消費税の扱いを確認"},
+    {"keywords": ["ドメイン", "お名前.com", "さくらインターネット", "エックスサーバー", "xserver", "レンタルサーバー"], "category": "通信費", "tax": "10%", "ratio": 1},
+    {"keywords": ["クラウドワークス", "ランサーズ", "外注", "業務委託"], "category": "外注工賃", "tax": "要確認", "ratio": 1, "note": "源泉徴収が要る報酬か確認"},
+    {"keywords": ["セミナー", "講座", "研修", "受講料", "udemy"], "category": "研修費", "tax": "10%", "ratio": 1},
+    {"keywords": ["書店", "書房", "丸善", "ジュンク堂", "紀伊國屋", "紀伊国屋", "kindle", "日本経済新聞", "日経", "新聞"], "category": "新聞図書費", "tax": "要確認", "ratio": 1, "note": "定期購読の新聞は軽減税率のことがある"},
+    {"keywords": ["損保", "損害保険", "火災保険", "自動車保険", "賠償責任保険"], "category": "損害保険料", "tax": "非課税", "ratio": null, "note": "私用と共用なら按分"},
+    {"keywords": ["修理", "修繕"], "category": "修繕費", "tax": "10%", "ratio": 1},
+    {"keywords": ["健康診断", "人間ドック"], "category": "要確認（福利厚生費か私用）", "tax": "要確認", "ratio": null, "note": "個人事業主本人の健康診断は経費にならないのが原則"},
+    {"keywords": ["居酒屋", "レストラン", "食堂", "焼肉", "寿司", "鮨", "割烹", "バル", "ビストロ", "カフェ", "喫茶", "珈琲", "スターバックス", "ドトール", "タリーズ", "コメダ", "uber eats", "出前館"], "category": "要確認（会議費・接待交際費・私用）", "tax": "要確認", "ratio": null, "note": "相手・人数・目的を記録する。持ち帰りは8%"},
+    {"keywords": ["セブン-イレブン", "セブンイレブン", "ファミリーマート", "ローソン", "ミニストップ", "スーパー", "イオン", "マックスバリュ"], "category": "要確認（私用の可能性）", "tax": "要確認", "ratio": null},
+    {"keywords": ["amazon", "アマゾン", "楽天市場", "yahoo!ショッピング", "メルカリ"], "category": "要確認（消耗品費か私用）", "tax": "要確認", "ratio": null, "note": "注文の中身を確認する"},
+    {"keywords": ["ヨドバシ", "ビックカメラ", "ヤマダ", "ケーズ", "文具", "コクヨ", "ダイソー", "セリア", "キャンドゥ", "コーナン", "カインズ", "コメリ", "ホーマック", "dcm"], "category": "消耗品費", "tax": "10%", "ratio": 1}
+  ]
+}

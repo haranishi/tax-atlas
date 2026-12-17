@@ -1,0 +1,87 @@
+{
+ "schema": "tax-atlas/1",
+ "jurisdiction": "JP",
+ "status": "confirmed",
+ "applies": {
+  "kind": "business-year-start",
+  "from": "2025-04-01",
+  "to": "2027-03-31"
+ },
+ "sources": {
+  "guide": {
+   "url": "https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/01.pdf",
+   "title": "国税庁 令和8年版 法人税の手引",
+   "checked_at": "2026-12-16"
+  },
+  "defense": {
+   "url": "https://www.nta.go.jp/publication/pamph/pdf/0025004-109_1.pdf",
+   "title": "国税庁 防衛特別法人税",
+   "checked_at": "2026-12-16"
+  },
+  "amend": {
+   "url": "https://www.nta.go.jp/publication/pamph/hojin/kaisei_gaiyo2026/pdf/G.pdf",
+   "title": "国税庁 令和8年度 法人税改正の概要",
+   "checked_at": "2026-12-16"
+  }
+ },
+ "values": {
+  "standard_rate": {
+   "value": 0.232,
+   "unit": "rate",
+   "source": "guide",
+   "quote": "普通法人の税率は原則として23.2％"
+  },
+  "sme_capital_max": {
+   "value": 100000000,
+   "unit": "yen",
+   "source": "guide",
+   "quote": "資本金の額等が1億円以下である普通法人"
+  },
+  "reduced_band": {
+   "value": 8000000,
+   "unit": "yen",
+   "source": "guide",
+   "quote": "所得金額のうち年800万円以下の部分"
+  },
+  "reduced_rate": {
+   "value": 0.15,
+   "unit": "rate",
+   "source": "guide",
+   "quote": "15％（中小企業者等の法人税率の特例）"
+  },
+  "reduced_rate_high_income": {
+   "value": 0.17,
+   "unit": "rate",
+   "source": "guide",
+   "quote": "所得金額が年10億円を超える事業年度は17％"
+  },
+  "high_income_threshold": {
+   "value": 1000000000,
+   "unit": "yen",
+   "source": "guide",
+   "quote": "所得金額が年10億円を超える事業年度"
+  },
+  "excluded_rate": {
+   "value": 0.19,
+   "unit": "rate",
+   "source": "guide",
+   "quote": "適用除外事業者は19％"
+  },
+  "local_corporation_tax_rate": {
+   "value": 0.103,
+   "unit": "rate",
+   "source": "guide",
+   "quote": "法人税額に10.3％の税率を乗じて計算"
+  },
+  "defense_surtax": {
+   "value": {
+    "rate": 0.04,
+    "annual_deduction": 5000000,
+    "from": "2026-04-01"
+   },
+   "unit": "rate / yen",
+   "source": "defense",
+   "quote": "基礎控除額は年500万円。税率4％"
+  }
+ }
+}

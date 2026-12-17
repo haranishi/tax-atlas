@@ -1,0 +1,27 @@
+{
+  "schema": "tax-atlas/1",
+  "jurisdiction": "JP",
+  "applies": {"kind": "any"},
+  "sources": {
+    "income_law": {"url": "https://laws.e-gov.go.jp/law/340AC0000000033", "title": "所得税法", "checked_at": "2026-12-16"},
+    "corp_law": {"url": "https://laws.e-gov.go.jp/law/340AC0000000034", "title": "法人税法", "checked_at": "2026-12-16"},
+    "local_law": {"url": "https://laws.e-gov.go.jp/law/325AC0000000226", "title": "地方税法", "checked_at": "2026-12-16"},
+    "calendar": {"url": "https://www.nta.go.jp/publication/pamph/koho/kurashi/pdf/19.pdf", "title": "国税庁 暮らしの税情報（申告と納税）", "checked_at": "2026-12-16"},
+    "defense": {"url": "https://www.nta.go.jp/publication/pamph/pdf/0025004-109_1.pdf", "title": "国税庁 防衛特別法人税", "checked_at": "2026-12-16"},
+    "withholding": {"url": "https://www.nta.go.jp/publication/pamph/gensen/shikata_r07/pdf/15.pdf", "title": "国税庁 源泉所得税の納付", "checked_at": "2026-12-16"}
+  },
+  "status": "confirmed",
+  "items": [
+    {"id": "income_tax", "applies_to": "individual", "tax": "所得税・復興特別所得税の確定申告", "level": "national", "office": "住所地の税務署", "deadline": "翌年2月16日〜3月15日（土日祝は翌平日）", "documents": ["確定申告書", "青色申告決算書（白色は収支内訳書）", "社会保険料などの控除証明書", "マイナンバー確認書類"], "source": "income_law"},
+    {"id": "consumption_tax_individual", "applies_to": "individual", "tax": "消費税（課税事業者のみ）", "level": "national", "office": "住所地の税務署", "deadline": "翌年3月31日", "documents": ["消費税の申告書", "税率ごとに区分した帳簿", "インボイス"], "condition": "課税事業者", "source": "calendar"},
+    {"id": "resident_tax", "applies_to": "individual", "tax": "個人住民税（市区町村民税・道府県民税）", "level": "municipal", "office": "1月1日の住所地の市区町村", "deadline": "3月15日（所得税の確定申告をした人は原則不要）", "documents": ["市民税・県民税申告書（必要な人だけ）"], "source": "local_law"},
+    {"id": "individual_business_tax", "applies_to": "individual", "tax": "個人事業税", "level": "prefecture", "office": "事業所のある都道府県の県税事務所", "deadline": "申告は3月15日（確定申告をすれば原則不要）。納付は8月と11月", "documents": ["確定申告書の事業税に関する事項の記入"], "source": "local_law"},
+    {"id": "depreciable_assets", "applies_to": "both", "tax": "固定資産税（償却資産の申告）", "level": "municipal", "office": "資産のある市区町村（23区は都税事務所）", "deadline": "1月31日（1月1日時点の資産）", "documents": ["償却資産申告書", "種類別明細書"], "condition": "事業用の償却資産がある", "source": "local_law"},
+    {"id": "withholding", "applies_to": "both", "tax": "源泉所得税の納付", "level": "national", "office": "給与を支払う事務所の所在地の税務署", "deadline": "翌月10日（従業員が常時10人未満で承認があれば7月10日と1月20日）", "documents": ["所得税徴収高計算書"], "condition": "給与や対象の報酬を支払う", "source": "withholding"},
+    {"id": "corporate_tax", "applies_to": "corporate", "tax": "法人税・地方法人税", "level": "national", "office": "本店所在地の税務署", "deadline": "事業年度終了の日の翌日から2か月以内（延長の制度あり）", "documents": ["法人税申告書と別表", "決算書", "勘定科目内訳明細書", "法人事業概況説明書", "適用額明細書（特例を使う場合）"], "source": "corp_law"},
+    {"id": "defense_surtax", "applies_to": "corporate", "tax": "防衛特別法人税（2026年4月1日以後に開始する事業年度から。税額が0でも申告）", "level": "national", "office": "本店所在地の税務署", "deadline": "法人税と同じ", "documents": ["防衛特別法人税の申告書"], "source": "defense"},
+    {"id": "consumption_tax_corporate", "applies_to": "corporate", "tax": "消費税（課税事業者のみ）", "level": "national", "office": "本店所在地の税務署", "deadline": "課税期間終了の日の翌日から2か月以内（届出で1か月延長可）", "documents": ["消費税の申告書", "税率ごとに区分した帳簿", "インボイス"], "condition": "課税事業者", "source": "calendar"},
+    {"id": "prefecture_corporate", "applies_to": "corporate", "tax": "法人道府県民税・法人事業税・特別法人事業税", "level": "prefecture", "office": "事務所のある都道府県の県税事務所（23区は都税事務所）", "deadline": "事業年度終了の日から2か月以内", "documents": ["第6号様式の申告書", "決算書"], "source": "local_law"},
+    {"id": "municipal_corporate", "applies_to": "corporate", "tax": "法人市町村民税", "level": "municipal", "office": "事務所のある市町村（23区は都税事務所に都民税として申告）", "deadline": "法人税の申告期限と同じ（原則2か月以内）", "documents": ["第20号様式の申告書"], "source": "local_law"}
+  ]
+}

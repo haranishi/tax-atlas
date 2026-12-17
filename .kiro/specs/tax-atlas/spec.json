@@ -1,0 +1,23 @@
+{
+  "feature_name": "tax-atlas",
+  "created_at": "2026-12-16T21:00:00+09:00",
+  "updated_at": "2026-12-17T15:13:00+09:00",
+  "language": "ja",
+  "phase": "tasks-generated",
+  "approval_basis": "依頼内容に基づき確定（2026-12-16）。全国の市区町村の値の収録は追加の依頼に基づき確定（2026-12-17）",
+  "approvals": {
+    "requirements": {
+      "generated": true,
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": true
+    }
+  },
+  "ready_for_implementation": true
+}

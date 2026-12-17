@@ -1,0 +1,27 @@
+{
+  "type": "individual",
+  "year": 2026,
+  "region": "秋田県由利本荘市",
+  "age": 42,
+  "business": {
+    "revenue": 7234567,
+    "expenses": 2000000,
+    "blue_deduction": 650000,
+    "category": "1",
+    "months": 12
+  },
+  "salary": 0,
+  "deductions": {
+    "mutual_aid": 120000,
+    "medical_paid": 140000,
+    "medical_reimbursed": 10000,
+    "other_income_tax": 0,
+    "other_resident_tax": 0
+  },
+  "family": {
+    "spouse": {"age": 40, "income": 0},
+    "dependents": [{"age": 4, "income": 0}]
+  },
+  "national_health_insurance": true,
+  "national_pension": true
+}

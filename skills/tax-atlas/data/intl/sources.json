@@ -1,0 +1,18 @@
+{
+  "schema": "tax-atlas/1",
+  "jurisdiction": "INTL",
+  "applies": {"kind": "any"},
+  "note": "日本以外の税率は同梱しない。ここは公式の入口の一覧（開けることを確かめたものだけ）。値は、調べて record で記録してから使う。",
+  "sources": {
+    "US": {"url": "https://www.irs.gov/businesses/small-businesses-self-employed/state-government-websites", "title": "IRS: State Government Websites（州の税務当局への入口）", "checked_at": "2026-12-16"},
+    "GB": {"url": "https://www.gov.uk/government/organisations/hm-revenue-customs", "title": "HM Revenue & Customs", "checked_at": "2026-12-16"},
+    "GB-ENG": {"url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-council-tax", "title": "GOV.UK: Live tables on Council Tax（イングランド）", "checked_at": "2026-12-16"},
+    "DE": {"url": "https://www.destatis.de/EN/Themes/Government/Taxes/_node.html", "title": "Destatis: Taxes", "checked_at": "2026-12-16"},
+    "FR": {"url": "https://www.impots.gouv.fr/accueil", "title": "impots.gouv.fr", "checked_at": "2026-12-16"},
+    "KR": {"url": "https://www.nts.go.kr/", "title": "National Tax Service (Korea)", "checked_at": "2026-12-16"},
+    "TW": {"url": "https://www.etax.nat.gov.tw/", "title": "Ministry of Finance eTax Portal (Taiwan)", "checked_at": "2026-12-16"},
+    "SG": {"url": "https://www.iras.gov.sg/", "title": "Inland Revenue Authority of Singapore", "checked_at": "2026-12-16"},
+    "HK": {"url": "https://www.ird.gov.hk/", "title": "Inland Revenue Department (Hong Kong)", "checked_at": "2026-12-16"},
+    "NZ": {"url": "https://www.ird.govt.nz/", "title": "Inland Revenue (New Zealand)", "checked_at": "2026-12-16"}
+  }
+}

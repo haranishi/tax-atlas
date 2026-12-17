@@ -1,0 +1,707 @@
+{
+ "schema": "tax-atlas/1",
+ "jurisdiction": "JP",
+ "applies": {
+  "kind": "fiscal-year",
+  "year": 2026
+ },
+ "note": "個人住民税の標準税率との差（上乗せはプラス、減税はマイナス）。ここに無い都道府県・市区町村は標準税率として扱い、確認を促す。",
+ "sources": {
+  "s03": {
+   "url": "https://www.pref.iwate.jp/kensei/zei/gaiyou/1011198.html",
+   "title": "岩手県 いわての森林づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s04": {
+   "url": "https://www.pref.miyagi.jp/soshiki/zeimu/kankyouzei.html",
+   "title": "宮城県 みやぎ環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s05": {
+   "url": "https://www.pref.akita.lg.jp/pages/archive/77619",
+   "title": "秋田県 秋田県水と緑の森づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s06": {
+   "url": "https://www.pref.yamagata.jp/020007/zei_shitsumon/midori/midori.html",
+   "title": "山形県 やまがた緑環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s07": {
+   "title": "福島県 ふくしま森林（もり）づくり県民税",
+   "url": "https://www.pref.fukushima.lg.jp/sec/01115d/zeimu23.html",
+   "checked_at": "2026-12-16"
+  },
+  "s08": {
+   "url": "https://www.pref.ibaraki.jp/nourinsuisan/rinsei/shinkozei/tax/gaiyou/index.html",
+   "title": "茨城県 森林湖沼環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s09": {
+   "url": "https://www.pref.tochigi.lg.jp/reiki/reiki_honbun/e101RG00001522.html",
+   "title": "栃木県 とちぎの元気な森づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s10": {
+   "url": "https://www.pref.gunma.jp/site/tax/5384.html",
+   "title": "群馬県 ぐんま緑の県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s14": {
+   "url": "https://www.pref.kanagawa.jp/zei/kenzei/a001/b001/002.html",
+   "title": "神奈川県 水源環境保全税",
+   "checked_at": "2026-12-16"
+  },
+  "s16": {
+   "url": "https://www.pref.toyama.jp/1603/kendodukuri/shinrinkasen/shinrin/moridukuri/faq.html",
+   "title": "富山県 水と緑の森づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s17": {
+   "url": "https://www.pref.ishikawa.lg.jp/zei/qa/a2.html",
+   "title": "石川県 いしかわ森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s19": {
+   "url": "https://www.pref.yamanashi.jp/zeimu/shinrinkankyouzei.html",
+   "title": "山梨県 森林環境税（県税）",
+   "checked_at": "2026-12-16"
+  },
+  "s20": {
+   "url": "https://www.pref.nagano.lg.jp/rinsei/sangyo/ringyo/shisaku/kenminzei/shikumi.html",
+   "title": "長野県 長野県森林づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s21": {
+   "url": "https://www.pref.gifu.lg.jp/page/8460.html",
+   "title": "岐阜県 清流の国ぎふ森林・環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s22": {
+   "url": "https://www.pref.shizuoka.jp/kurashikankyo/zei/kenzeigaiyou/1002336/1011807.html",
+   "title": "静岡県 森林（もり）づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s23": {
+   "url": "https://www.city.nagoya.jp/kurashi/zeikin/1037356/1011880/1011883/index.html",
+   "title": "名古屋市 税額の計算方法",
+   "checked_at": "2026-12-16"
+  },
+  "s24": {
+   "url": "https://www2.town.komono.mie.jp/site/tyouminzei/1598.html",
+   "title": "三重県 みえ森と緑の県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s25": {
+   "url": "https://www.pref.shiga.lg.jp/bg00/1780.html",
+   "title": "滋賀県 琵琶湖森林づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s26": {
+   "url": "https://www.pref.kyoto.jp/shinrinhozen/tax.html",
+   "title": "京都府 京都府豊かな森を育てる府民税",
+   "checked_at": "2026-12-16"
+  },
+  "s27": {
+   "url": "https://www.pref.osaka.lg.jp/o120030/midorikikaku/shinrinkankyozei/shikumi.html",
+   "title": "大阪府 大阪府森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s28": {
+   "url": "https://web.pref.hyogo.lg.jp/kk22/pa04_000000001.html",
+   "title": "兵庫県 県民緑税",
+   "checked_at": "2026-12-16"
+  },
+  "s29": {
+   "url": "https://www.pref.nara.lg.jp/n023/12162.html",
+   "title": "奈良県 奈良県森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s30": {
+   "url": "https://www.pref.wakayama.lg.jp/prefg/010500/kenzei/moridukuri/moridukuri.html",
+   "title": "和歌山県 紀の国森づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s31": {
+   "url": "https://www.pref.tottori.lg.jp/309149.htm",
+   "title": "鳥取県 豊かな森づくり協働税",
+   "checked_at": "2026-12-16"
+  },
+  "s32": {
+   "url": "https://www.pref.shimane.lg.jp/life/zei/ken/syurui/mizuto/mizuto.html",
+   "title": "島根県 水と緑の森づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s33": {
+   "url": "https://www.pref.okayama.lg.jp/page/detail-21757.html",
+   "title": "岡山県 おかやま森づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s34": {
+   "url": "https://www.pref.hiroshima.lg.jp/site/zei/1172044970276.html",
+   "title": "広島県 ひろしまの森づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s35": {
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/5/12482.html",
+   "title": "山口県 やまぐち森林づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s38": {
+   "url": "https://www.pref.ehime.jp/page/1629.html",
+   "title": "愛媛県 森林環境税（愛媛県独自税制）",
+   "checked_at": "2026-12-16"
+  },
+  "s39": {
+   "url": "https://www.pref.kochi.lg.jp/doc/zei-shikumi/",
+   "title": "高知県 森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s40": {
+   "url": "https://www.pref.fukuoka.lg.jp/contents/kojinkenminzei.html",
+   "title": "福岡県 福岡県森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s41": {
+   "url": "https://www.pref.saga.lg.jp/kiji00332041/index.html",
+   "title": "佐賀県 佐賀県森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s42": {
+   "url": "https://www.pref.nagasaki.jp/bunrui/kurashi-kankyo/zeikin/kenzeijoho/kenzeisyurui/sinrinkannkyou/body.html",
+   "title": "長崎県 ながさき森林環境税",
+   "checked_at": "2026-12-16"
+  },
+  "s43": {
+   "url": "https://www.pref.kumamoto.jp/soshiki/90/1880.html",
+   "title": "熊本県 熊本県水とみどりの森づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s44": {
+   "url": "https://www.pref.oita.jp/site/zei/sinrinkeizoku03.html",
+   "title": "大分県 おおいた森づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s45": {
+   "url": "https://www.pref.miyazaki.lg.jp/kankyoshinrin/kurashi/shizen/20260107092207.html",
+   "title": "宮崎県 水と緑の森林づくり税",
+   "checked_at": "2026-12-16"
+  },
+  "s46": {
+   "url": "https://www.pref.kagoshima.jp/ab07/kurashi-kankyo/zei/shinzei/shinrin/sinrin.html",
+   "title": "鹿児島県 みんなの森づくり県民税",
+   "checked_at": "2026-12-16"
+  },
+  "s141003": {
+   "title": "横浜市 横浜みどり税の概要",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/y-shizei/midorizei/midorizei.html",
+   "checked_at": "2026-12-16"
+  },
+  "s281000": {
+   "url": "https://www.city.kobe.lg.jp/a39067/kenko/fukushi/carenet/ninchisyou/kobemodel.html",
+   "title": "神戸市 認知症神戸モデルに係る個人市民税均等割の超過課税",
+   "checked_at": "2026-12-16"
+  },
+  "s231002": {
+   "url": "https://www.city.nagoya.jp/kurashi/zeikin/1037356/1011880/1012157/1033970.html",
+   "title": "名古屋市 個人市民税の5％減税",
+   "checked_at": "2026-12-16"
+  },
+  "s282090": {
+   "url": "https://www.city.toyooka.lg.jp/kurashi/zeikin/shizei/1019701/1000790.html",
+   "title": "豊岡市 都市計画税の廃止に伴う個人市民税所得割の超過課税",
+   "checked_at": "2026-12-16"
+  },
+  "s052108": {
+   "url": "https://www.city.yurihonjo.lg.jp/1000002/1001862/1001903/1002999.html",
+   "title": "由利本荘市 個人住民税の計算方法",
+   "checked_at": "2026-12-16"
+  }
+ },
+ "prefectures": {
+  "03": {
+   "value": {
+    "per_capita": 1000,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "いわての森林づくり県民税",
+   "status": "confirmed",
+   "source": "s03",
+   "quote": "合計 135万円 以下 個人 1,000円 個人 県民税 均等割額 1,000円 1,00"
+  },
+  "04": {
+   "value": {
+    "per_capita": 1200,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "みやぎ環境税",
+   "status": "confirmed",
+   "source": "s04",
+   "quote": "法人 宮城県 法人 超過課税 税率 個人 1,200円 法人 標準税率 10% 相当額 資本金等の額"
+  },
+  "05": {
+   "value": {
+    "per_capita": 800,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "秋田県水と緑の森づくり税",
+   "status": "confirmed",
+   "source": "s05",
+   "quote": "県民税 均等割 超過課税 県民税 均等割 上乗せ 2 税率 個人 年額 800円 法人 年額 法人 県民税 均等割額 8% 相当額"
+  },
+  "06": {
+   "value": {
+    "per_capita": 1000,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "やまがた緑環境税",
+   "status": "confirmed",
+   "source": "s06",
+   "quote": "以下 県民税 均等割 個人 年間 1,000円 法人 2,000円 80,0"
+  },
+  "07": {
+   "value": {
+    "per_capita": 1000,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "ふくしま森林づくり県民税",
+   "status": "confirmed",
+   "source": "s07",
+   "quote": "県民税 均等割 加算 個人 年額 1，000円"
+  },
+  "08": {
+   "value": {
+    "per_capita": 1000,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "森林湖沼環境税",
+   "status": "confirmed",
+   "source": "s08",
+   "quote": "均等割 超過課税 上乗せ 税率 個人 茨城県 個人 年額 1,000円 個人 県民税 均等割",
+   "ends": 2026
+  },
+  "09": {
+   "value": {
+    "per_capita": 700,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "とちぎの元気な森づくり県民税",
+   "status": "confirmed",
+   "source": "s09",
+   "quote": "人の県民税の均等割の税率は、県税条例第22条の規定にかかわらず、同条に定める額に700円を加算した額とする。(平29条例31・令2条例35",
+   "ends": 2027
+  },
+  "10": {
+   "value": {
+    "per_capita": 700,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "ぐんま緑の県民税",
+   "status": "confirmed",
+   "source": "s10",
+   "quote": "均等割 区分 均等割 1,700円 個人 均等割"
+  },
+  "14": {
+   "value": {
+    "per_capita": 300,
+    "income_rate": 0.00025
+   },
+   "unit": "yen / rate",
+   "name": "水源環境保全税",
+   "status": "confirmed",
+   "source": "s14",
+   "quote": "令和4年度 から 令和8年度 まで 税率 均等割 1,000円 300円 1,300円 所得割 2％ 0.025％ 2.025％",
+   "next": {
+    "year": 2027,
+    "value": {
+     "per_capita": 300,
+     "income_rate": 0.00018
+    },
+    "quote": "令和9年度 から 令和13年度 まで 税率 均等割 1,000円 300円 1,300円 所得割 2％ 0.018％ 2.018％"
+   }
+  },
+  "16": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "水と緑の森づくり税",
+   "status": "confirmed",
+   "source": "s16",
+   "quote": "4 4 個人 年間 500円 法人等 資本金等の額 年間 1,",
+   "ends": 2026
+  },
+  "17": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "いしかわ森林環境税",
+   "status": "confirmed",
+   "source": "s17",
+   "quote": "均等割 年額 1,500円 市町村民税 均等割 年額 3,000円 県民税"
+  },
+  "19": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "森林環境税（県税）",
+   "status": "confirmed",
+   "source": "s19",
+   "quote": "以下 法人 法人等 税率 個人 年額 500円 法人 均等割額 5% 資本金等の額 均等割額 5% 相当額 5"
+  },
+  "20": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "長野県森林づくり県民税",
+   "status": "confirmed",
+   "source": "s20",
+   "quote": "合計 以下 超過税額 個人 年額 500円",
+   "ends": 2027
+  },
+  "21": {
+   "value": {
+    "per_capita": 1000,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "清流の国ぎふ森林・環境税",
+   "status": "confirmed",
+   "source": "s21",
+   "quote": "以下 法人 法人等 税率 個人 年額 1,000円 法人 均等割額 10% 相当額 資本金等の額 均等割",
+   "ends": 2026
+  },
+  "22": {
+   "value": {
+    "per_capita": 400,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "森林（もり）づくり県民税",
+   "status": "confirmed",
+   "source": "s22",
+   "quote": "個人 法人等 税率 個人 400円 個人 県民税 均等割 400円 上乗せ 法人等 1"
+  },
+  "23": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "あいち森と緑づくり税",
+   "status": "confirmed",
+   "source": "s23",
+   "quote": "市民税 2,800円 市民税 税率 市民税 県民税 1,500円 500円 所得割額"
+  },
+  "24": {
+   "value": {
+    "per_capita": 1000,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "みえ森と緑の県民税",
+   "status": "confirmed",
+   "source": "s24",
+   "quote": "町民税 3,000円 県民税 2,000円 均等割 年額 1,000円 所得割"
+  },
+  "25": {
+   "value": {
+    "per_capita": 800,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "琵琶湖森林づくり県民税",
+   "status": "confirmed",
+   "source": "s25",
+   "quote": "1 1 法人 法人等 税額 個人 800円 法人 2,200円 〜 88,000円 法人"
+  },
+  "26": {
+   "value": {
+    "per_capita": 600,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "京都府豊かな森を育てる府民税",
+   "status": "confirmed",
+   "source": "s26",
+   "quote": "府民税 京都府 府民税 1. 税額 年額 600円 個人 府民税 均等割 1,000円 上乗せ"
+  },
+  "27": {
+   "value": {
+    "per_capita": 300,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "大阪府森林環境税",
+   "status": "confirmed",
+   "source": "s27",
+   "quote": "14 1253 から 大阪府 年額 300円 個人 府民税 均等割額 加算 個人 府民税 個人",
+   "ends": 2027
+  },
+  "28": {
+   "value": {
+    "per_capita": 800,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "県民緑税",
+   "status": "confirmed",
+   "source": "s28",
+   "quote": "法人 法人等 超過税率 年額 個人 800円 個人 県民税 均等割 標準税率 1,000円 上乗せ"
+  },
+  "29": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "奈良県森林環境税",
+   "status": "confirmed",
+   "source": "s29",
+   "quote": "5万円 以下 合計 以下 税率 個人 年額 500円 法人 県民税 均等割 税額 5% 相当額"
+  },
+  "30": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "紀の国森づくり税",
+   "status": "confirmed",
+   "source": "s30",
+   "quote": "以下 法人 法人 県民税 均等割 個人 年額 500円 法人 法人 県民税 均等割 5 法人 区分",
+   "ends": 2026
+  },
+  "31": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "豊かな森づくり協働税",
+   "status": "confirmed",
+   "source": "s31",
+   "quote": "法人 法人等 個人 500円 令和5年度 から 令和9年度 まで",
+   "ends": 2027
+  },
+  "32": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "水と緑の森づくり税",
+   "status": "confirmed",
+   "source": "s32",
+   "quote": "県民税 均等割額 加算 個人 年額 500円 県民税 均等割 個人"
+  },
+  "33": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "おかやま森づくり県民税",
+   "status": "confirmed",
+   "source": "s33",
+   "quote": "個人 法人等 税率 個人 年額 500円 法人 均等割額 5% 相当額"
+  },
+  "34": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "ひろしまの森づくり県民税",
+   "status": "confirmed",
+   "source": "s34",
+   "quote": "2 個人 年額 500円 均等割額 加算 法人 年額 均等割額",
+   "ends": 2026
+  },
+  "35": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "やまぐち森林づくり県民税",
+   "status": "confirmed",
+   "source": "s35",
+   "quote": "法人 法人等 税率 加算 個人 年額 500円 法人 年額 1,000円 から 40,000円 県民税"
+  },
+  "38": {
+   "value": {
+    "per_capita": 700,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "森林環境税（愛媛県独自税制）",
+   "status": "confirmed",
+   "source": "s38",
+   "quote": "から 令和7年度 から 5年 個人 年額 700円 法人 均等割 標準税率 7% 相当額"
+  },
+  "39": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "森林環境税",
+   "status": "confirmed",
+   "source": "s39",
+   "quote": "高知県 県民税 均等割 500円 年額 加算"
+  },
+  "40": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "福岡県森林環境税",
+   "status": "confirmed",
+   "source": "s40",
+   "quote": "均等割 均等割 県民税 市町村民税 合計 1,500円 1 3 3,000円 2 3 4"
+  },
+  "41": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "佐賀県森林環境税",
+   "status": "confirmed",
+   "source": "s41",
+   "quote": "個人 年額 500円 個人 県民税 均等割額 1,000円 加算 合計",
+   "ends": 2027
+  },
+  "42": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "ながさき森林環境税",
+   "status": "confirmed",
+   "source": "s42",
+   "quote": "超過課税 個人 個人 県民税 均等割 税額 年額 500円 平成19年度 から 令和8年度 法人",
+   "ends": 2026
+  },
+  "43": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "熊本県水とみどりの森づくり税",
+   "status": "confirmed",
+   "source": "s43",
+   "quote": "から 年間 500円 個人"
+  },
+  "44": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "おおいた森づくり税",
+   "status": "confirmed",
+   "source": "s44",
+   "quote": "2年度 まで 法人 令和13年 3 31 まで 2 税率 年額 個人 500円 法人 1,000円 40,000円 法人 県民税"
+  },
+  "45": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "水と緑の森林づくり税",
+   "status": "confirmed",
+   "source": "s45",
+   "quote": "12年度 まで 令和8年 4 1 から 令和13年 3 31 まで 税額 500円 個人 1,000 40,0"
+  },
+  "46": {
+   "value": {
+    "per_capita": 500,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "みんなの森づくり県民税",
+   "status": "confirmed",
+   "source": "s46",
+   "quote": "500円 県民税 均等割 1,000円 500円"
+  }
+ },
+ "municipalities": {
+  "141003": {
+   "value": {
+    "per_capita": 900,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "横浜みどり税",
+   "status": "confirmed",
+   "source": "s141003",
+   "quote": "個人 市民税 均等割 年間 900円 上乗せ"
+  },
+  "281000": {
+   "value": {
+    "per_capita": 400,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "認知症神戸モデルに係る個人市民税均等割の超過課税",
+   "status": "confirmed",
+   "source": "s281000",
+   "quote": "個人 市民税 均等割 上乗せ 1人あたり 年間 400円",
+   "ends": 2027
+  },
+  "231002": {
+   "value": {
+    "per_capita": -200,
+    "income_rate": -0.003
+   },
+   "unit": "yen / rate",
+   "name": "個人市民税の5％減税",
+   "status": "confirmed",
+   "source": "s231002",
+   "quote": "所得割 3 税率 税率 区分 税率 均等割 2,800円 所得割 7.7% 1 市民税 税率 2 所得割"
+  },
+  "282090": {
+   "value": {
+    "per_capita": 0,
+    "income_rate": 0.001
+   },
+   "unit": "yen / rate",
+   "name": "都市計画税の廃止に伴う個人市民税所得割の超過課税",
+   "status": "confirmed",
+   "source": "s282090",
+   "quote": "1 32万円 所得割 税率 均等割額 令和6年度 から 市民税 県民税 所得割 6.1% 1 4.0% 1,000円 4 均等割 3,00"
+  },
+  "052108": {
+   "value": {
+    "per_capita": 0,
+    "income_rate": 0
+   },
+   "unit": "yen / rate",
+   "name": "上乗せなし（市民税の均等割3,000円・所得割6%）",
+   "status": "confirmed",
+   "source": "s052108",
+   "quote": "市民税 3,000円 県民税 1,800円 均等割額 4,800円 市民税 所得割 6% 県民税 所得割 4%"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "tax-atlas/1",
+  "jurisdiction": "JP",
+  "applies": {"kind": "fiscal-year", "year": 2026},
+  "sources": {
+    "law": {"url": "https://laws.e-gov.go.jp/law/325AC0000000226", "title": "地方税法（e-Gov法令検索）", "checked_at": "2026-12-16"},
+    "order": {"url": "https://laws.e-gov.go.jp/law/325CO0000000245", "title": "地方税法施行令", "checked_at": "2026-12-16"},
+    "rule": {"url": "https://laws.e-gov.go.jp/law/329M50000002023", "title": "地方税法施行規則", "checked_at": "2026-12-16"},
+    "forest": {"url": "https://laws.e-gov.go.jp/law/431AC0000000003", "title": "森林環境税及び森林環境譲与税に関する法律", "checked_at": "2026-12-16"},
+    "special": {"url": "https://laws.e-gov.go.jp/law/431AC0000000004", "title": "特別法人事業税及び特別法人事業譲与税に関する法律", "checked_at": "2026-12-16"}
+  },
+  "status": "confirmed",
+  "source": "law",
+  "values": {
+    "resident_income_rate": {
+      "value": {"pref": 0.04, "muni": 0.06, "pref_designated": 0.02, "muni_designated": 0.08},
+      "unit": "rate",
+      "quote": "百分の四（指定都市の区域内に住所を有する場合には、百分の二）／百分の六（指定都市の場合は百分の八）"
+    },
+    "resident_per_capita": {
+      "value": {"pref": 1000, "muni": 3000},
+      "unit": "yen",
+      "quote": "個人の均等割の標準税率は、千円とする／三千円とする"
+    },
+    "forest_environment_tax": {"value": 1000, "unit": "yen", "source": "forest", "quote": "森林環境税の税率は、千円とする"},
+    "resident_basic_deduction": {
+      "value": [[24000000, 430000], [24500000, 290000], [25000000, 150000]],
+      "unit": "[合計所得の上限, 控除額]",
+      "quote": "二千四百万円以下である場合 四十三万円／二千四百五十万円以下 二十九万円／二千五百万円以下 十五万円"
+    },
+    "resident_spouse_deduction": {
+      "value": [[9000000, 330000, 380000], [9500000, 220000, 260000], [10000000, 110000, 130000]],
+      "unit": "[本人の合計所得の上限, 一般, 老人]",
+      "quote": "九百万円以下 三十三万円（老人控除対象配偶者は三十八万円）／二十二万円（二十六万円）／十一万円（十三万円）"
+    },
+    "resident_dependent_deduction": {
+      "value": {"general": 330000, "specific": 450000, "elderly": 380000, "elderly_cohabiting": 450000},
+      "unit": "yen",
+      "quote": "各控除対象扶養親族につき三十三万円（特定扶養親族は四十五万円、老人扶養親族は三十八万円）／同居直系尊属は四十五万円"
+    },
+    "dependent_income_limit": {
+      "value": 580000,
+      "unit": "yen",
+      "quote": "前年の合計所得金額が五十八万円以下である者をいう"
+    },
+    "adjustment_deduction": {
+      "value": {
+        "income_limit": 25000000,
+        "threshold": 2000000,
+        "floor": 50000,
+        "difference": {"basic": 50000, "dependent_general": 50000, "dependent_specific": 180000, "dependent_elderly": 100000, "dependent_elderly_cohabiting": 130000},
+        "spouse_difference": [[9000000, 50000, 100000], [9500000, 40000, 60000], [10000000, 20000, 30000]],
+        "rate": {"pref": 0.02, "muni": 0.03, "pref_designated": 0.01, "muni_designated": 0.04}
+      },
+      "unit": "yen",
+      "quote": "五万円に…加算した金額／二百万円を超える場合…五万円を下回る場合には、五万円／百分の二（指定都市は百分の一）／百分の三（百分の四）"
+    },
+    "exemption_income_levy": {
+      "value": {"per_person": 350000, "base": 100000, "dependents_add": 320000},
+      "unit": "yen",
+      "quote": "三十五万円に…同一生計配偶者及び扶養親族の数に一を加えた数を乗じて得た金額に十万円を加算した金額（扶養がある場合は三十二万円を加算）"
+    },
+    "exemption_per_capita": {
+      "value": {"per_person": 350000, "base": 100000, "dependents_add": 210000, "grade_ratio": {"1": 1.0, "2": 0.9, "3": 0.8}},
+      "unit": "yen",
+      "source": "rule",
+      "quote": "一級地一・〇、二級地〇・九、三級地〇・八（基本額は三十五万円、加算額は二十一万円に率を乗じた額を参酌：施行令47条の3）"
+    },
+    "exemption_special_persons_limit": {
+      "value": 1350000,
+      "unit": "yen",
+      "quote": "障害者、未成年者、寡婦又はひとり親（合計所得金額が百三十五万円を超える場合を除く）"
+    },
+    "business_tax_deduction": {"value": 2900000, "unit": "yen", "quote": "二百九十万円を控除する"},
+    "business_tax_rates": {
+      "value": {"1": 0.05, "2": 0.04, "3": 0.05, "3-reduced": 0.03},
+      "unit": "rate",
+      "quote": "第一種事業 百分の五／第二種事業 百分の四／第三種事業 百分の五（七十二条の二第十項第五号・第七号は百分の三）"
+    },
+    "business_categories": {
+      "value": {
+        "1": ["物品販売業", "保険業", "金銭貸付業", "物品貸付業", "不動産貸付業", "製造業", "電気供給業", "土石採取業", "電気通信事業", "運送業", "運送取扱業", "船舶定係場業", "倉庫業", "駐車場業", "請負業", "印刷業", "出版業", "写真業", "席貸業", "旅館業", "料理店業", "飲食店業", "周旋業", "代理業", "仲立業", "問屋業", "両替業", "公衆浴場業", "演劇興行業", "遊技場業", "遊覧所業"],
+        "2": ["畜産業", "水産業"],
+        "3": ["医業", "歯科医業", "薬剤師業", "獣医業", "弁護士業", "司法書士業", "行政書士業", "公証人業", "弁理士業", "税理士業", "公認会計士業", "計理士業", "社会保険労務士業", "コンサルタント業", "設計監督者業", "不動産鑑定業", "デザイン業", "諸芸師匠業", "理容業", "美容業", "クリーニング業", "公衆浴場業（政令で定めるものを除く）"],
+        "3-reduced": ["あん摩・マッサージ又は指圧・はり・きゆう・柔道整復などの医業に類する事業", "装蹄師業"]
+      },
+      "unit": "list",
+      "quote": "第一種事業・第二種事業・第三種事業（地方税法72条の2第8項〜第10項の列挙。政令で定める類似の事業を含む）"
+    },
+    "corporate_per_capita_pref": {
+      "value": [[10000000, 20000], [100000000, 50000], [1000000000, 130000], [5000000000, 540000], [null, 800000]],
+      "unit": "[資本金等の額の上限, 年額]",
+      "quote": "年額二万円／五万円／十三万円／五十四万円／八十万円（地方税法52条）"
+    },
+    "corporate_per_capita_muni": {
+      "value": [
+        [10000000, false, 50000], [10000000, true, 120000], [100000000, false, 130000], [100000000, true, 150000],
+        [1000000000, false, 160000], [1000000000, true, 400000], [null, false, 410000], [5000000000, true, 1750000], [null, true, 3000000]
+      ],
+      "unit": "[資本金等の額の上限, 従業者50人超か, 年額]（市町村の一覧の9区分と同じ順）",
+      "quote": "五万円／十二万円／十三万円／十五万円／十六万円／四十万円／四十一万円／百七十五万円／三百万円（地方税法312条）"
+    },
+    "corporate_levy_rate": {
+      "value": {"pref": 0.01, "pref_limit": 0.02, "muni": 0.06, "muni_limit": 0.084},
+      "unit": "rate",
+      "quote": "道府県 百分の一（百分の二を超えることができない）／市町村 百分の六（百分の八・四を超えることができない）"
+    },
+    "corporate_business_tax": {
+      "value": {"brackets": [[4000000, 0.035], [8000000, 0.053], [null, 0.07]]},
+      "unit": "[所得の上限, 標準税率]",
+      "quote": "年四百万円以下 百分の三・五／年八百万円以下 百分の五・三／年八百万円超 百分の七（地方税法72条の24の7）"
+    },
+    "special_corporate_business_tax": {"value": 0.37, "unit": "rate", "source": "special", "quote": "基準法人所得割額に百分の三十七の税率を乗じて得た金額"},
+    "property_tax": {
+      "value": {"rate": 0.014, "exemption": {"land": 300000, "house": 200000, "depreciable": 1500000}},
+      "unit": "rate / yen",
+      "quote": "固定資産税の標準税率は、百分の一・四とする／土地三十万円、家屋二十万円、償却資産百五十万円に満たない場合"
+    },
+    "city_planning_tax_limit": {"value": 0.003, "unit": "rate", "quote": "百分の〇・三を超えることができない"}
+  }
+}

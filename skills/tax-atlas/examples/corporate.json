@@ -1,0 +1,17 @@
+{
+  "type": "corporate",
+  "region": "秋田県由利本荘市",
+  "fiscal_year_start": "2026-04-01",
+  "fiscal_year_end": "2027-03-31",
+  "capital": 10000000,
+  "employees": 8,
+  "taxable_income": 12345678,
+  "flags": {
+    "multiple_offices": false,
+    "large_parent": false,
+    "excluded_business": false,
+    "cooperative": false,
+    "in_liquidation": false,
+    "group_tax": false
+  }
+}

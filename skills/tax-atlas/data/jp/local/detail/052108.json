@@ -1,0 +1,54 @@
+{
+  "schema": "tax-atlas/1",
+  "jurisdiction": "JP-052108",
+  "applies": {"kind": "fiscal-year", "year": 2026},
+  "sources": {
+    "tax_ordinance": {"url": "https://www.city.yurihonjo.lg.jp/reiki/reiki_honbun/r127RG00000183.html", "title": "由利本荘市税条例", "checked_at": "2026-12-16"},
+    "planning_ordinance": {"url": "https://www.city.yurihonjo.lg.jp/reiki/reiki_honbun/r127RG00000185.html", "title": "由利本荘市都市計画税条例", "checked_at": "2026-12-16"},
+    "nhi_ordinance": {"url": "https://www.city.yurihonjo.lg.jp/reiki/reiki_honbun/r127RG00000425.html", "title": "由利本荘市国民健康保険税条例", "checked_at": "2026-12-16"},
+    "nhi_page": {"url": "https://www.city.yurihonjo.lg.jp/1000002/1001863/1001913/1003028.html", "title": "由利本荘市 国民健康保険税", "checked_at": "2026-12-16"},
+    "hojin_page": {"url": "https://www.city.yurihonjo.lg.jp/1000002/1001862/1001904/1003014.html", "title": "由利本荘市 法人の市民税", "checked_at": "2026-12-16"},
+    "shisan_page": {"url": "https://www.city.yurihonjo.lg.jp/1000002/1001862/1001905/1003019.html", "title": "由利本荘市 固定資産税", "checked_at": "2026-12-16"},
+    "ken_page": {"url": "https://www.pref.akita.lg.jp/pages/archive/77139", "title": "秋田県 法人県民税・法人事業税 Q&A", "checked_at": "2026-12-16"},
+    "honjo": {"url": "https://www.nta.go.jp/about/organization/sendai/location/akita/honjo/index.htm", "title": "国税庁 本荘税務署", "checked_at": "2026-12-16"}
+  },
+  "status": "confirmed",
+  "values": {
+    "property_tax_rate": {"value": 0.014, "unit": "rate", "source": "tax_ordinance", "quote": "固定資産税の税率は、100分の1.4とする"},
+    "city_planning_tax": {
+      "value": {"rate": 0.001, "area": "都市計画区域のうち用途地域と条例で定める区域の土地・家屋（償却資産は対象外）"},
+      "unit": "rate",
+      "source": "planning_ordinance",
+      "quote": "都市計画税の税率は、100分の0.1とする"
+    },
+    "region_grade": {"value": "3", "unit": "級地", "source": "tax_ordinance", "quote": "前年の合計所得金額が28万円に…を乗じて得た金額に10万円を加算した金額（扶養がある場合は16万8,000円を加算）"},
+    "exemption_per_capita": {"value": {"per_person": 280000, "base": 100000, "dependents_add": 168000}, "unit": "yen", "source": "tax_ordinance", "quote": "28万円…10万円を加算…16万8,000円を加算した金額以下である者に対しては、均等割を課さない"},
+    "national_health_insurance": {
+      "value": {
+        "components": [
+          {"id": "medical", "label": "基礎（医療）分", "income_rate": 0.086, "per_person": 22500, "per_household": 26000, "cap": 670000},
+          {"id": "support", "label": "後期高齢者支援金分", "income_rate": 0.027, "per_person": 11800, "per_household": 0, "cap": 260000},
+          {"id": "care", "label": "介護納付金分（40〜64歳）", "income_rate": 0.028, "per_person": 14000, "per_household": 0, "cap": 170000, "age_min": 40, "age_max": 64},
+          {"id": "child", "label": "子ども・子育て支援納付金分", "income_rate": 0.004, "per_person": 1600, "per_adult_extra": 100, "per_household": 0, "cap": 30000, "under18_per_person_free": true}
+        ],
+        "income_deduction": 430000,
+        "reduction": {"base": 430000, "per_extra_earner": 100000, "levels": [{"rate": 0.7, "per_member": 0}, {"rate": 0.5, "per_member": 310000}, {"rate": 0.2, "per_member": 570000}]},
+        "preschool_per_person_reduction": 0.5
+      },
+      "unit": "yen / rate",
+      "source": "nhi_ordinance",
+      "quote": "100分の8.6…2万2,500円…2万6,000円／100分の2.7…1万1,800円／100分の2.8…1万4,000円／100分の0.40…1,600円…100円／限度額 67万円・26万円・17万円・3万円"
+    },
+    "offices": {
+      "value": [
+        {"for": ["法人市民税", "法人の設立・異動の届出", "個人の市県民税", "軽自動車税"], "name": "由利本荘市 総務部税務課", "address": "秋田県由利本荘市尾崎17番地（本庁舎1階）", "phone": "0184-24-6302", "source": "hojin_page"},
+        {"for": ["固定資産税", "都市計画税", "償却資産の申告"], "name": "由利本荘市 総務部税務課 資産税班", "address": "秋田県由利本荘市尾崎17番地（本庁舎1階）", "phone": "0184-24-6305", "source": "shisan_page"},
+        {"for": ["法人県民税", "法人事業税", "特別法人事業税", "県の法人設立・設置届"], "name": "秋田県総合県税事務所 課税部課税第一課", "address": null, "phone": "018-860-3338", "source": "ken_page"},
+        {"for": ["法人税", "地方法人税", "防衛特別法人税", "所得税", "消費税"], "name": "本荘税務署（由利本荘市・にかほ市を管轄）", "address": "由利本荘市給人町17番 本荘合同庁舎", "phone": "0184-22-2335", "source": "honjo"}
+      ],
+      "unit": "list",
+      "source": "hojin_page",
+      "quote": "総務部税務課 由利本荘市尾崎17番地（本庁舎1階）電話：0184-24-6302"
+    }
+  }
+}

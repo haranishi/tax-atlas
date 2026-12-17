@@ -1,0 +1,9 @@
+.agent-harness/
+__pycache__/
+*.pyc
+.DS_Store
+/out/
+.kiro/settings/
+
+# 収集作業の置き場（原本と中間ファイル。コミットしない）
+.work/
